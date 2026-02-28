@@ -1,0 +1,14 @@
+{
+  "backend_url": "http://localhost:5002",
+  "monitor_id": "monitor_01",
+  "monitor_secret": "secret_key",
+  "machine_id": "RIG-001",
+  "operator_wallet": "0x1234567890abcdef1234567890abcdef12345678",
+  "pool_type": "unknown",
+  "heartbeat_interval_sec": 30,
+  "miner": {
+    "type": "cgminer",
+    "host": "127.0.0.1",
+    "port": 4028
+  }
+}

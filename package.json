@@ -1,0 +1,17 @@
+{
+  "name": "rigagent",
+  "version": "1.0.0",
+  "main": "dist/agent.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/agent.js",
+    "dev": "ts-node src/agent.ts",
+    "mock": "ts-node src/mockCgminer.ts",
+    "test": "ts-node src/test.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^25.3.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  }
+}
